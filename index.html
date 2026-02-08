@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Payal ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+section{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+/* Backgrounds */
+.page1{background:linear-gradient(120deg,#ff758c,#ff7eb3);}
+.page2{background:linear-gradient(120deg,#1f1c2c,#928dab);}
+.page3{background:linear-gradient(120deg,#141e30,#243b55);}
+.page4{background:linear-gradient(120deg,#41295a,#2F0743);}
+.page5{background:radial-gradient(circle,#ff4b6e,#000);}
+
+.card{
+    max-width:430px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:38px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.4);
+    animation:fadeUp 2s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+h1,h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:15px;
+}
+
+h1{font-size:34px}
+h2{font-size:28px}
+
+p{
+    font-size:16px;
+    line-height:1.8;
+}
+
+.heart{
+    font-size:60px;
+    animation:beat 1.5s infinite;
+    margin-bottom:12px;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.25)}
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 32px;
+    border-radius:40px;
+    background:linear-gradient(135deg,#ff4b6e,#ff758c);
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.btn:hover{transform:scale(1.08)}
+
+.proposal{
+    font-size:22px;
+    font-weight:500;
+    margin-top:20px;
+    animation:fadeUp 2s ease;
+}
+
+/* Floating hearts */
+.hearts span{
+    position:absolute;
+    bottom:-10vh;
+    font-size:22px;
+    animation:float 7s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0) scale(0.6);opacity:0}
+    50%{opacity:1}
+    100%{transform:translateY(-110vh) scale(1.2);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC (FIXED & WORKING) -->
+<iframe id="music"
+    width="0"
+    height="0"
+    src="https://www.youtube.com/embed/2Vv-BfVoq4g?enablejsapi=1"
+    frameborder="0"
+    allow="autoplay; encrypted-media">
+</iframe>
+
+<!-- PAGE 1 -->
+<section class="page1">
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>Payal</h1>
+        <p>
+            This is not just a website…<br>
+            It’s everything I feel for you.
+        </p>
+        <a href="#page2" class="btn">Begin Our Story ✨</a>
+    </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page2" id="page2">
+    <div class="card">
+        <h2>How It Started</h2>
+        <p>
+            I never planned to fall in love.<br>
+            But somewhere between our talks,<br>
+            laughter, and silence — I did.
+        </p>
+        <a href="#page3" class="btn">Next 💫</a>
+    </div>
+</section>
+
+<!-- PAGE 3 (MESSAGE 1) -->
+<section class="page3" id="page3">
+    <div class="card">
+        <h2>What You Are To Me</h2>
+        <p>
+            “You're not someone I want to be with,<br>
+            you are someone I can't be without.<br>
+            Stay in my life forever.”
+        </p>
+        <a href="#page4" class="btn">One More Promise ❤️</a>
+    </div>
+</section>
+
+<!-- PAGE 4 (MESSAGE 2 + MUSIC) -->
+<section class="page4" id="page4">
+    <div class="card">
+        <h2>My Heart Knows</h2>
+        <p>
+            “No one else could have done it,<br>
+            but you've turned me into one of the world's luckiest people.<br>
+            I desire to spend my entire life with you.<br>
+            My dear, happy proposal day!”
+        </p>
+        <a href="#page5" class="btn" onclick="playMusic()">Final Page 💍</a>
+        <p style="font-size:12px;opacity:0.8;margin-top:8px;">
+            (Turn volume up 🎧)
+        </p>
+    </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page5" id="page5">
+    <div class="card">
+        <div class="heart">💍</div>
+        <h2>Payal</h2>
+        <p class="proposal">
+            With all my heart and soul…<br><br>
+            <b>Will you marry me?</b> ❤️
+        </p>
+    </div>
+</section>
+
+<!-- Floating Hearts -->
+<div class="hearts">
+    <span style="left:10%">❤️</span>
+    <span style="left:30%">💖</span>
+    <span style="left:50%">💘</span>
+    <span style="left:70%">💗</span>
+    <span style="left:90%">❤️</span>
+</div>
+
+<script>
+function playMusic(){
+    const iframe = document.getElementById("music");
+    iframe.src += "&autoplay=1";
+}
+
+// random hearts
+document.querySelectorAll(".hearts span").forEach(h=>{
+    h.style.animationDelay = Math.random()*5+"s";
+    h.style.fontSize = Math.random()*18+18+"px";
+});
+</script>
+
+</body>
+                                                        </html>
